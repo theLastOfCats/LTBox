@@ -45,7 +45,7 @@ jobs:
     env:
       PYTHON_VERSION: ${{ inputs.python-version != '' && inputs.python-version || vars.PYTHON_VERSION || '3.14' }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Restore Python tool caches
         uses: actions/cache@v5

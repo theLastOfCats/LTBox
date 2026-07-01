@@ -23,7 +23,7 @@ jobs:
     outputs:
       should_run: ${{ contains(fromJSON('["schedule","workflow_dispatch"]'), github.event_name) && 'true' || steps.filter.outputs.python_ci }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         if: ${{ !contains(fromJSON('["schedule","workflow_dispatch"]'), github.event_name) }}
       - id: filter
         if: ${{ !contains(fromJSON('["schedule","workflow_dispatch"]'), github.event_name) }}
